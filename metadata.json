@@ -1,0 +1,5 @@
+{
+  "name": "GNK's AI",
+  "description": "An AI chatbot that allows users to ask questions and receive responses from the Gemini API. This is intended to be integrated into a Python Gen AI project.",
+  "requestFramePermissions": []
+}
